@@ -2,7 +2,7 @@
 
 # BigBrotr
 
-**Observability, Developer Tools, and Research for Nostr**
+**Observability, Tools, and Research for Nostr Protocol**
 
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Nostr](https://img.shields.io/badge/Nostr-Protocol-purple)](https://nostr.com)
