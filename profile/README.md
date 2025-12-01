@@ -6,9 +6,9 @@
 
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Nostr](https://img.shields.io/badge/Nostr-Protocol-purple)](https://nostr.com)
-[![Docs](https://img.shields.io/badge/Docs-bigbrotr.com-blue)](https://bigbrotr.com)
+[![Website](https://img.shields.io/badge/Website-bigbrotr.com-blue)](https://bigbrotr.com)
 
-[Documentation](https://bigbrotr.com) · [Python Library](https://pypi.org/project/nostr-tools/) · [API Reference](https://bigbrotr.github.io/nostr-tools/)
+[Website](https://bigbrotr.com) · [Python Library](https://pypi.org/project/nostr-tools/) · [API Reference](https://bigbrotr.github.io/nostr-tools/)
 
 </div>
 
